@@ -1,5 +1,0 @@
-myvenv/
-chroma_db/
-.env
-*.pdf
-__pycache__/
